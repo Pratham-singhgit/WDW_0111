@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hotel Booking Form</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Hotel Booking Form</h1>
+
+        <p>Book your comfortable stay with us!</p>
+
+        <form action="#" method="post">
+
+            <h2>Guest Information</h2>
+
+            <label for="name">Full Name</label>
+            <input type="text" id="name"
+                   placeholder="Enter your full name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email"
+                   placeholder="Enter your email" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone"
+                   placeholder="Enter your phone number" required>
+
+            <h2>Booking Details</h2>
+
+            <label for="checkin">Check-in Date</label>
+            <input type="date" id="checkin" required>
+
+            <label for="checkout">Check-out Date</label>
+            <input type="date" id="checkout" required>
+
+            <label for="guests">Number of Guests</label>
+
+            <select id="guests" required>
+                <option value="">Select Guests</option>
+                <option>1 Guest</option>
+                <option>2 Guests</option>
+                <option>3 Guests</option>
+                <option>4 Guests</option>
+            </select>
+
+            <label for="rooms">Number of Rooms</label>
+
+            <select id="rooms" required>
+                <option value="">Select Rooms</option>
+                <option>1 Room</option>
+                <option>2 Rooms</option>
+                <option>3 Rooms</option>
+            </select>
+
+            <label for="roomtype">Room Type</label>
+
+            <select id="roomtype" required>
+                <option value="">Select Room Type</option>
+                <option>Standard Room</option>
+                <option>Deluxe Room</option>
+                <option>Luxury Suite</option>
+                <option>Family Room</option>
+            </select>
+
+            <label for="requests">Special Requests</label>
+
+            <textarea id="requests"
+                      placeholder="Enter your special requests"></textarea>
+
+            <button type="submit">Book Now</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>

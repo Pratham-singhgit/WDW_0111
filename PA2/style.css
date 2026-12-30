@@ -1,0 +1,99 @@
+
+/* Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaf0f5;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Main Container */
+.container {
+    width: 90%;
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Main Heading */
+h1 {
+    text-align: center;
+    color: #234567;
+}
+
+/* Paragraph */
+p {
+    text-align: center;
+    color: #777;
+}
+
+/* Section Headings */
+h2 {
+    color: #234567;
+    font-size: 20px;
+    margin-top: 25px;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Input, Select and Textarea */
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+/* Focus Effect */
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #234567;
+}
+
+/* Textarea */
+textarea {
+    height: 90px;
+    resize: vertical;
+}
+
+/* Booking Button */
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    background-color: #234567;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Button Hover */
+button:hover {
+    background-color: #152e48;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .container {
+        width: 90%;
+        padding: 18px;
+    }
+}
